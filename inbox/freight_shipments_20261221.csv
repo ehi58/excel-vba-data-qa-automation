@@ -1,0 +1,26 @@
+shipment_id,mode,house_bill,carrier,origin,destination,eta,arrived_on,customs_status,broker,last_free_day,delivered_on,consignee,pieces,weight_kg,value_usd
+SHP-2201,AIR,NBA-261210-11,Skyline Cargo Airlines,HKG,ORD,2026-12-15,2026-12-15,Released,Coastal Customs Brokerage,2026-12-17,2026-12-16,Copperleaf Electronics,92,1096,7600
+SHP-2202,AIR,NBA-261212-14,Eastwind Air Cargo,PVG,JFK,2026-12-18,2026-12-18,Released,Garden State Brokers,2026-12-20,2026-12-19,Northgate Office Systems,39,762,26550
+SHP-2203,OCEAN,NBO-261114-08,Bluewater Consolidators,CNNGB,USNYC,2026-12-14,2026-12-14,Released,Garden State Brokers,2026-12-18,,Northgate Home Goods,8,2240,10320
+SHP-2204,AIR,NBA-261207-03,Atlantic Bridge Airways,FRA,EWR,2026-12-19,2026-12-19,Hold,Coastal Customs Brokerage,2026-12-21,,Ridgeline Industrial Supply,5,2130,38450
+SHP-2205,AIR,NBA-261210-04,Eastwind Air Cargo,SGN,ATL,12/20/2026,20-Dec-2026,released,Coastal Customs Brokerage,2026-12-22,,Peachtree Apparel Group,110,1508,27480
+SHP-2206,OCEAN,NBO-261112-09,Bluewater Consolidators,VNSGN,USSAV,2026-12-12,2026-12-12,Released,Coastal Customs Brokerage,2026-12-16,,Summit Fitness Gear,6,4050,11400
+SHP2207,AIR,NBA-261205-05,Eastwind Air Cargo,TPE,LAX,2026-12-15,2026-12-15,Released,Coastal Customs Brokerage,2026-12-17,2026-12-16,Westfield Hardware Distributors,4,1520,17400
+SHP-2208,AIR,NBA-261204-06,Atlantic Bridge Airways,BOM,JFK,2026-12-17,2026-12-17,Released,,2026-12-19,2026-12-18,Ironbound Pump & Valve,5,2680,17040
+SHP-2209,TRUCK,NBT-261218-02,Harbor Line LTL,MEX,LRD,2026-12-22,,Not Filed,Coastal Customs Brokerage,,,Westfield Hardware Distributors,12,5400,21800
+SHP-2210,AIR,NBA-261209-10,Eastwind Air Cargo,KUL,ATL,2026-12-18,2026-12-18,Released,Coastal Customs Brokerage,2026-12-20,2026-12-19,Magnolia Medical Supply,3,930,15600
+SHP-2210,AIR,NBA-261209-10,Eastwind Air Cargo,KUL,ATL,2026-12-18,2026-12-18,Released,Coastal Customs Brokerage,2026-12-20,2026-12-19,Magnolia Medical Supply,3,930,15600
+SHP-2212,AIR,NBA-261208-11,Atlantic Bridge Airways,CDG,JFK,2026-12-16,2026-12-16,Released,Garden State Brokers,2026-12-18,2026-12-17,Ironbound Pump & Valve,4,0,24400
+SHP-2213,AIR,NBA-261211-07,Skyline Cargo Airlines,PEN,ORD,2026-12-16,2026-12-16,Released,Coastal Customs Brokerage,2026-12-18,2026-12-17,Copperleaf Electronics,1200,"12,400",4450
+SHP-2214,OCEAN,NBO-261110-12,Bluewater Consolidators,CNXMN,USNYC,2026-02-30,,Filed,Garden State Brokers,,,Northgate Home Goods,8,1440,5760
+SHP-2215,AIR,NBA-261213-15,Skyline Cargo Airlines,HKG,ORD,2026-12-19,2026-12-19,Released,Coastal Customs Brokerage,2026-12-21,2026-12-18,Copperleaf Electronics,14,220,3900
+SHP-2216,OCEAN,NBO-261116-16,Bluewater Consolidators,CNSHA,USNYC,2026-12-17,,Filed,Garden State Brokers,,,Northgate Home Goods,10,3100,14200
+SHP-2217,AIR,NBA-261214-17,Eastwind Air Cargo,JFKX,MIA,2026-12-18,2026-12-18,Released,Coastal Customs Brokerage,2026-12-20,2026-12-19,Bayview Auto Parts,6,410,8800
+SHP-2218,AIR,NBA-261215-18,Atlantic Bridge Airways,AMS,EWR,2026-12-19,2026-12-19,Pending,Coastal Customs Brokerage,2026-12-21,2026-12-20,Ridgeline Industrial Supply,3,260,6100
+SHP-2219,AIR,NBA-261215-19,  Atlantic   Bridge Airways ,LHR,EWR,2026-12-18,2026-12-18,Released,Coastal Customs Brokerage,2026-12-20,2026-12-19,Ridgeline Industrial Supply,2,88,2950
+SHP-2220,OCEAN,NBO-261117-20,Bluewater Consolidators,CNNGB,USNYC,"Dec 13, 2026",2026-12-13,Released,Garden State Brokers,2026-12-17,2026-12-16,Northgate Home Goods,12,3600,"$18,450.00"
+SHP-2221,AIR,NBA-261216-21,Skyline Cargo Airlines,ICN,ORD,2026-12-20,2026-12-20,Released,Coastal Customs Brokerage,2026-12-22,,Copperleaf Electronics,7,640,9900
+SHP-2222,OCEAN,NBO-261118-22,Bluewater Consolidators,VNSGN,USSAV,2026-12-15,2026-12-15,Hold,Coastal Customs Brokerage,2026-12-20,,Summit Fitness Gear,9,5100,13800
+SHP-2223,AIR,NBA-261219-23,Eastwind Air Cargo,TPE,LAX,2026-12-23,,Not Filed,Coastal Customs Brokerage,,,Westfield Hardware Distributors,3,390,4100
+SHP-2224,OCEAN,NBO-261119-24,Bluewater Consolidators,CNXMN,USNYC,2026-12-16,2026-12-16,Released,Garden State Brokers,2026-12-20,2026-12-18,Northgate Home Goods,6,1800,7300
+SHP-2225,OCEAN,NBO-261120-25,Bluewater Consolidators,VNSGN,USSAV,2026-12-14,2026-12-14,Released,Coastal Customs Brokerage,2026-12-18,2026-12-17,Summit Fitness, Inc,6,4050,11400
