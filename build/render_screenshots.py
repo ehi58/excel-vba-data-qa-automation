@@ -51,11 +51,19 @@ def color_of(cell) -> str | None:
     return "#" + rgb[-6:]
 
 
+HEADER_FILL = "#1F3A5F"
+
+
 def font_color(cell) -> str | None:
     c = cell.font.color if cell.font else None
-    rgb = c.rgb if c is not None else None
+    rgb = c.rgb if c is not None and c.type == "rgb" else None
     if isinstance(rgb, str) and len(rgb) == 8 and rgb not in ("FF000000",):
         return "#" + rgb[-6:]
+    # StyleHeader (modUtil.bas) sets white text on the navy header fill. LibreOffice
+    # keeps the fill but drops that font color when it saves the sample, so draw the
+    # header as Excel shows it.
+    if (color_of(cell) or "").upper() == HEADER_FILL:
+        return "#ffffff"
     return None
 
 
